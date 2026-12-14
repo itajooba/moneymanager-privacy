@@ -16,8 +16,8 @@ If you want to delete your **entire account** and stop using the app, see
 ## What you can delete from inside the app
 
 Every record you create in Money Manager Pro can be deleted from within the
-app. There is no separate request needed — deletion happens immediately and
-syncs to the cloud (for signed-in users) within minutes.
+app. There is no separate request needed — the item is removed from your
+phone immediately and, for signed-in users, from the cloud at the next sync.
 
 You can delete:
 
@@ -41,15 +41,18 @@ You can delete:
 The item is removed from your device immediately. If you are signed in to the
 cloud, the deletion propagates to your other devices on the next sync.
 
-## How to delete several items at once
+## Deleting items that are in use
 
-- To delete **all transactions in a specific account**: delete that account,
-  which removes its associated transactions.
-- To delete **all data of a specific category**: delete the category and its
-  sub-categories.
-- To delete **everything in the cloud at once**: sign in to Profile, scroll
-  to Cloud, and delete each backup snapshot, then delete your account (see
-  the dedicated [account deletion page]({{ "/delete-account.html" | relative_url }})).
+An account or category that still has transactions cannot be deleted until
+those transactions are deleted or moved. The app tells you when this is the
+case.
+
+## Deleting everything
+
+To remove everything stored in the cloud, ask us to delete your account (see
+the dedicated [account deletion page]({{ "/delete-account.html" | relative_url }})).
+To remove the copy on your phone, clear the app's data in Android Settings or
+uninstall the app.
 
 ## What is deleted versus what is retained
 

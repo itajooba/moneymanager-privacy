@@ -5,54 +5,51 @@ title: Delete your account — Money Manager Pro
 
 # Delete your account and data — Money Manager Pro
 
-You can delete your Money Manager Pro account and all associated data in two
-ways. Choose whichever works for you.
+This page explains how to ask for your Money Manager Pro account and its
+data to be deleted.
 
-## Option 1 — From inside the app (fastest)
+## How to ask
 
-1. Open Money Manager Pro on your phone.
-2. Tap the **Profile** tab at the bottom.
-3. Scroll to the bottom of the screen and tap **Delete account**.
-4. Confirm the deletion.
+1. Send an email to [shashi.k@abitindia.com](mailto:shashi.k@abitindia.com)
+   with the subject **Delete my Money Manager Pro account**.
+2. Send it from the email address you use to sign in to the app, or state
+   that address in the message, so we can find the account.
+3. Sign out of the app on all your phones after sending the request.
 
-This permanently removes:
+In app version 0.4.1 or later, if you are signed in, **Profile → Delete
+account** opens this email for you with your account email already filled in.
+In older versions, or if you have uninstalled the app, send the email yourself
+as described above. The app cannot delete an account by itself yet.
 
-- Your account credentials (email, password).
-- Your synced cloud data — transactions, accounts, categories, loans,
-  investments, goals, and backups.
-- Your locally stored data on the device you are using.
-
-The operation is irreversible and completes within seconds.
-
-## Option 2 — If you no longer have the app installed
-
-If you've uninstalled Money Manager Pro and you still want your account and
-its cloud data permanently erased, email us:
-
-- **Email:** [shashi.k@abitindia.com](mailto:shashi.k@abitindia.com)
-- **Subject:** Delete my account
-- **Send from:** the email address you used to sign up
-
-We'll verify the request and complete the deletion **within 30 days**, and
-confirm by reply. Backups and any other cloud copies are removed as part of
-the same process.
+We will delete the account **within 30 days** of receiving the request. We may
+reply once to confirm the request really came from the account's owner.
 
 ## What is deleted, and what (if anything) is retained
 
 **Deleted within 30 days of your request:**
 
 - Account credentials (email, password)
-- Profile fields (display name, phone number, avatar)
+- Profile fields (display name, avatar)
 - All cloud-stored financial data (transactions, accounts, categories, loans,
   investments, goals, recurring rules)
 - All cloud backups and snapshots
 - Your device registrations
 
-**Retained only where required by applicable law:**
+**Not deleted by us:**
 
-- Subscription / billing records held by Google Play for tax-compliance
-  purposes (we do not store these — Google does, on its own retention
-  schedule).
+- **Data on your phone.** The app keeps its own copy on each device. After
+  the account is deleted a phone stops syncing and backing up. Data already
+  on a phone stays until you clear the app's data in Android Settings or
+  uninstall the app.
+- **Android's backup.** If Android backup is on, Google may hold a copy of
+  the app's data in your Google account. Manage it in your phone's Settings
+  under Google → Backup.
+- **Crash diagnostics.** These are not linked to your account and expire on
+  their own (90 days at the time of writing).
+- **Subscriptions and purchase records.** Deleting the account does not
+  cancel a paid subscription. Cancel it in Google Play → Payments and
+  subscriptions. Google keeps its own billing records, on its own retention
+  schedule, for tax-compliance purposes.
 
 ## Questions
 

@@ -6,10 +6,10 @@ title: Privacy Policy — Money Manager Pro
 # Privacy Policy — Money Manager Pro
 
 **Effective date:** 19 May 2026
-**Last updated:** 19 May 2026
+**Last updated:** 14 December 2026
 
 Money Manager Pro ("the app", "we", "us") is an expense-tracking app operated by
-Shashi Kant Pandidhat ("the developer"). This policy explains what data the
+Shashi Kant Pandidhar, an individual developer based in India ("the developer"). This policy explains what data the
 app collects, why, where it is stored, the legal bases for processing, and
 the choices and rights you have. By creating an account or using the app you
 confirm that you have read and understood this policy.
@@ -18,13 +18,13 @@ confirm that you have read and understood this policy.
 
 The app has two usage modes:
 
-- **Without an account (local-only).** Your financial data stays on your
-  device. We do not receive it.
+- **Without an account (local-only).** Your financial records are stored on
+  your device and are not sent to us. Two things still apply to you: crash
+  diagnostics (Section 2) and Android's own backup (Section 4).
 - **With an account (signed in).** Your data is additionally stored in the
   cloud so it can be backed up and synced across your devices.
 
-Most of this policy concerns signed-in use. If you never create an account, the
-only sections that apply are *Local storage* and *Permissions the app requests*.
+Most of this policy concerns signed-in use.
 
 ## 2. What we collect
 
@@ -38,7 +38,9 @@ cross-app or cross-site behavioural tracking.
 **Account information** (only if you sign up)
 
 - Email address and password — handled by Google Firebase Authentication.
-- Display name, and an optional phone number, if you choose to provide them.
+- Display name — stored with your account.
+- An optional phone number, if you choose to enter one. It is kept only on
+  your device and is not sent to us.
 
 **Financial records you enter**
 
@@ -52,24 +54,28 @@ cross-app or cross-site behavioural tracking.
 
 **Device information**
 
-- A Firebase Installation ID — a random identifier used to manage your
-  signed-in devices (for example, to enforce the multi-device limit). It is
-  not an advertising identifier and is not used to track you across other
-  apps or services.
+- A Firebase Installation ID — a random identifier for this install of the
+  app, used to manage your signed-in devices (for example, to enforce the
+  device limit) and by crash diagnostics. It is not an advertising identifier
+  and is not used to track you across other apps or services.
+- When you are signed in, the app stores a record of each device signed in to
+  your account: the device's manufacturer and model, its Android version, the
+  app version, and when the device was first and last seen. You can see this
+  list in the app under Profile → Manage devices.
 
 **Subscription status**
 
 - Whether your account is on the free or paid plan.
 
-**Crash diagnostics**
+**Crash diagnostics** (all users, with or without an account)
 
-- If the app crashes, Firebase Crashlytics (operated by Google) records a
-  diagnostic report so we can identify and fix the bug. This includes a
-  crash stack trace, the device model, the operating-system version, the
-  app version, the crash timestamp, and a randomly generated installation
-  identifier. It does **not** include your email, name, financial records,
-  or any other content you have entered. We use this data solely to improve
-  the app's stability.
+- If the app crashes, or if sync fails in an unexpected way, Firebase
+  Crashlytics (operated by Google) records a diagnostic report so we can
+  identify and fix the fault. This includes a stack trace (where in the app's
+  code the failure happened), the device model, the operating-system version,
+  the app version, the time, and the installation identifier described above.
+  We do not deliberately include your email, name, or financial records in
+  these reports. We use this data solely to improve the app's stability.
 
 ## 3. How we use your data, and the legal bases we rely on
 
@@ -97,12 +103,21 @@ or use it for any purpose beyond operating the app for you.
 ## 4. Where your data is stored and who processes it
 
 **Local storage.** All your financial data is stored on your device. If you
-are not signed in, it never leaves your device.
+are not signed in, the app does not send it to us.
+
+**Android backup.** The app's database is included in Android's own backup
+and device-to-device transfer. If backup is turned on in your phone's
+settings, Android may store a copy of your records in your Google account,
+and may copy them to a new phone when you set one up. This is done by
+Android, not by us, applies whether or not you have an account in the app,
+and we cannot see that copy. You can turn it off in your phone's Settings
+under Google → Backup.
 
 **Cloud storage (signed-in users).** When you are signed in, your data is
 stored using **Google Firebase** services — Firebase Authentication, Cloud
 Firestore, and Firebase Installations — operated by Google LLC on Google
-Cloud infrastructure. Google acts as our data processor. See Google's privacy
+Cloud infrastructure. Crash diagnostics (all users) are processed by Firebase
+Crashlytics, also operated by Google. Google acts as our data processor. See Google's privacy
 practices at <https://firebase.google.com/support/privacy>.
 
 Access to your cloud data is restricted by server-side security rules so
@@ -135,9 +150,12 @@ We retain your data only as long as necessary for the purposes above:
 - **Financial records** — retained on your device until you delete them or
   uninstall the app, and in the cloud until you delete them or delete your
   account.
-- **Backups** — pruned automatically per plan: the free plan retains the
-  most recent snapshot; the paid plan retains up to seven. Snapshots older
-  than **30 days** are deleted automatically.
+- **Backups** — pruned by the app each time a new backup is made: the free
+  plan retains the most recent snapshot; the paid plan retains up to seven.
+  Snapshots older than **30 days** are removed at that time. If you stop
+  using the app, the last snapshot stays until your account is deleted.
+- **Crash diagnostics** — retained by Firebase Crashlytics for its standard
+  retention period (90 days at the time of writing).
 - **Authentication and security logs** — retained by Firebase Authentication
   for a limited period for fraud-prevention and account-security purposes.
 
@@ -150,14 +168,16 @@ contacting us.
 
 - **Right of access** — view your data within the app at any time.
 - **Right to rectification** — edit or correct any field within the app.
-- **Right to erasure ("right to be forgotten")** — delete your data and
-  account from within the app, or by writing to us (see Section 8).
+- **Right to erasure ("right to be forgotten")** — delete individual records
+  within the app, and ask us to delete your account and all its data (see
+  Section 8).
 - **Right to restriction of processing** — sign out to stop cloud processing
   while keeping your local data.
 - **Right to object** — object to processing based on legitimate interests by
   contacting us.
-- **Right to data portability** — use the backup feature to obtain a copy of
-  your records.
+- **Right to data portability** — contact us to request a copy of the records
+  held in your account. The app's backup feature stores a snapshot in your
+  account that you can restore in the app; it does not give you a file.
 - **Right to withdraw consent** — at any time, as described in Section 3.
 - **Right to lodge a complaint with a supervisory authority** — for example,
   your local Data Protection Authority in the EU/UK, or the Data Protection
@@ -170,15 +190,19 @@ We respond to verifiable rights requests within **30 days**.
 
 ## 8. Account and data deletion
 
-You can delete your account and all associated data at any time **from within
-the app**: open the Profile tab and use the account-deletion option.
+You can ask us to delete your account and all associated cloud data at any
+time. Send an email to **shashi.k@abitindia.com** with the subject
+**"Delete my Money Manager Pro account"**, from the email address you used to
+sign up (or naming that address in the message). In app version 0.4.1 or
+later, if you are signed in, Profile → Delete account opens this email for
+you. The app cannot delete an account by itself yet.
 
-If you no longer have the app installed and still want your account and data
-deleted, send an email to **shashi.k@abitindia.com** with the subject
-**"Delete my account"**, from the email address you used to sign up. We will
-verify the request and complete the deletion within **30 days**, and confirm
-by reply. Backups and other cloud copies are removed as part of this process,
-subject to the legal-retention exceptions noted in Section 6.
+We will verify the request and complete the deletion within **30 days**.
+Backups and other cloud copies are removed as part of this process, subject
+to the legal-retention exceptions noted in Section 6. Data already stored on
+your phone stays there until you clear the app's data or uninstall the app.
+The full steps are on the
+[account deletion page]({{ "/delete-account.html" | relative_url }}).
 
 ## 9. Permissions the app requests
 
@@ -186,8 +210,10 @@ subject to the legal-retention exceptions noted in Section 6.
   upcoming EMI or bill due dates) on your device. No data is sent anywhere
   to do this. You can revoke the permission at any time in your device
   settings.
-- **Network access** — used only for cloud sync, backup, and subscription
-  billing when you are signed in.
+- **Network access** — used for cloud sync and backup when you are signed in.
+  With or without an account, it is also used to send crash diagnostics, to
+  check Google Play for app updates, and to talk to Google Play Billing about
+  subscriptions.
 
 ## 10. Security
 
